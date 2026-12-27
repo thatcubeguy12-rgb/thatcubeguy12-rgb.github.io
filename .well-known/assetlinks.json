@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.thatcubeguy12_rgb.twa",
+      "sha256_cert_fingerprints": [
+        "20:7C:C5:3F:43:A7:28:02:3A:72:3D:42:7E:23:1D:52:D9:BF:61:ED:D8:93:4B:92:01:0A:16:48:93:67:BC:53"
+      ]
+    }
+  }
+]
